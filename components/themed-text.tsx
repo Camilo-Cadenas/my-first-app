@@ -37,6 +37,7 @@ const styles = StyleSheet.create({
   default: {
     fontSize: 16,
     lineHeight: 24,
+    
   },
   defaultSemiBold: {
     fontSize: 16,
@@ -47,6 +48,7 @@ const styles = StyleSheet.create({
     fontSize: 32,
     fontWeight: 'bold',
     lineHeight: 32,
+    color: 'red',
   },
   subtitle: {
     fontSize: 20,
